@@ -6,6 +6,8 @@ All vehicles, procedures and package checks are made up. Nothing is flashed.
 
 ![Screenshot](docs/screenshot.png)
 
+**Tech:** Qt/QML, C++17, GoogleTest, Python, MCP, LangGraph, Gemini, RAG (keyword search)
+
 ## What it does
 
 - Starts an update only after the user approves it
