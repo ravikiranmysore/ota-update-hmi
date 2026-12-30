@@ -1,0 +1,26 @@
+cmake_minimum_required(VERSION 3.21)
+project(ota_update_hmi LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+find_package(Qt6 QUIET COMPONENTS Quick QuickControls2)
+if(Qt6_FOUND)
+    set(CMAKE_AUTOMOC ON)
+    qt_add_executable(ota_hmi src/main.cpp)
+    qt_add_resources(ota_hmi qml PREFIX "/" FILES qml/Main.qml)
+    target_compile_definitions(ota_hmi PRIVATE
+        STATUS_FILE="${CMAKE_CURRENT_SOURCE_DIR}/fleet_status.json")
+    target_link_libraries(ota_hmi PRIVATE Qt6::Quick Qt6::QuickControls2)
+endif()
+
+include(FetchContent)
+FetchContent_Declare(googletest
+    URL https://github.com/google/googletest/archive/refs/tags/v1.15.2.zip)
+set(INSTALL_GTEST OFF CACHE BOOL "" FORCE)
+FetchContent_MakeAvailable(googletest)
+enable_testing()
+add_executable(ota_tests tests/test_ota.cpp)
+target_include_directories(ota_tests PRIVATE src)
+target_link_libraries(ota_tests PRIVATE GTest::gtest_main)
+include(GoogleTest)
+gtest_discover_tests(ota_tests)

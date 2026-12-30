@@ -1,0 +1,14 @@
+[
+  {"id": "PR-01", "title": "Low battery", "roles": ["owner", "service"],
+   "keywords": ["battery", "low", "charge", "power"],
+   "text": "Charge the vehicle to at least 50 %. Then approve the update again."},
+  {"id": "PR-02", "title": "Vehicle moving", "roles": ["owner", "service"],
+   "keywords": ["moving", "driving", "drive", "park", "parked"],
+   "text": "Park the vehicle safely. Then approve the update again."},
+  {"id": "PR-03", "title": "Failed install and rollback", "roles": ["owner", "service"],
+   "keywords": ["failed", "fail", "rollback", "rolled", "install"],
+   "text": "The old version is kept. Retry once. If it fails again, contact service."},
+  {"id": "PR-04", "title": "Package not verified", "roles": ["service"],
+   "keywords": ["package", "verified", "unverified", "verification", "signature"],
+   "text": "Do not install. Request a new package and record the incident."}
+]

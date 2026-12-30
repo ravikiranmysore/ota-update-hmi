@@ -1,0 +1,47 @@
+[
+    {
+        "canApprove": true,
+        "canFix": false,
+        "canReject": true,
+        "info": "v1 to v2, battery 80 %, parked",
+        "name": "Car A",
+        "reason": "",
+        "state": "Available"
+    },
+    {
+        "canApprove": true,
+        "canFix": true,
+        "canReject": true,
+        "info": "v1 to v2, battery 30 %, parked",
+        "name": "Car B",
+        "reason": "Battery below 50 %",
+        "state": "Blocked"
+    },
+    {
+        "canApprove": true,
+        "canFix": false,
+        "canReject": true,
+        "info": "v1 to v2, battery 80 %, moving",
+        "name": "Car C",
+        "reason": "",
+        "state": "Available"
+    },
+    {
+        "canApprove": true,
+        "canFix": false,
+        "canReject": true,
+        "info": "v1 to v2, battery 80 %, parked",
+        "name": "Car D",
+        "reason": "",
+        "state": "Available"
+    },
+    {
+        "canApprove": true,
+        "canFix": false,
+        "canReject": true,
+        "info": "v1 to v2, battery 80 %, parked",
+        "name": "Car E",
+        "reason": "",
+        "state": "Available"
+    }
+]
